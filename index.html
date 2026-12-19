@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лабораторная работа № 3, вариант 3. Анимации переключателя, пагинации, шариков и петуха.">
+  <meta name="robots" content="index, follow">
+  <title>Студия движения — лабораторная № 3</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <header class="wrap"><a class="brand" href="#top">Студия движения</a><nav aria-label="Анимации"><a href="#day">День и ночь</a><a href="#pages">Стрелки</a><a href="#balls">Шарики</a><a href="#rooster">Петух</a></nav></header>
+  <main class="wrap" id="top">
+    <div class="intro"><p>Лабораторная № 3 · Вариант 3</p><h1>Студия движения</h1><p>Бондаренко Ксения Константиновна</p></div>
+    <div class="grid">
+      <section id="day"><h2>7. День и ночь</h2><p>Нажмите на переключатель, чтобы сменить время суток.</p>
+        <div class="stage sky"><button type="button" class="switch" role="switch" aria-checked="false" aria-label="Ночной режим"><span class="orb" aria-hidden="true"></span><span class="cloud" aria-hidden="true"></span><span class="stars" aria-hidden="true"></span></button></div>
+      </section>
+      <section id="pages"><h2>8. Стрелки</h2><p>Наведите на стрелку и перелистайте все пять страниц.</p>
+        <div class="stage page-stage"><div class="pager" role="group" aria-label="Перелистывание"><button type="button" class="arrow prev" aria-label="Предыдущая страница" aria-disabled="true"><span></span></button><output aria-live="polite" id="page-number">1 / 5</output><button type="button" class="arrow next" aria-label="Следующая страница" aria-disabled="false"><span></span></button></div></div>
+      </section>
+      <section id="balls"><h2>9. Шарики</h2><p>Нажмите на группу шариков, чтобы запустить колебания.</p>
+        <div class="stage ball-stage"><button type="button" class="balls" aria-label="Запустить или повторить колебания"><span class="ball" style="--ball:#315b74" aria-hidden="true"></span><span class="ball" style="--ball:#464d61" aria-hidden="true"></span><span class="ball" style="--ball:#744953" aria-hidden="true"></span><span class="ball" style="--ball:#9d4946" aria-hidden="true"></span><span class="ball" style="--ball:#c14c3a" aria-hidden="true"></span><span class="ball" style="--ball:#d14f32" aria-hidden="true"></span></button></div>
+      </section>
+      <section id="rooster"><h2>19. Петух</h2><p>Персонаж из HTML и CSS. Нажмите на сцену для паузы.</p>
+        <div class="stage coop"><button class="bird-control" type="button" aria-label="Пауза анимации петуха" aria-pressed="false">
+          <span class="bird" aria-hidden="true"><span class="tail"><i></i><i></i><i></i></span><span class="leg first"></span><span class="leg second"></span><span class="body"><span class="wing"></span></span><span class="neck"><span class="head"><span class="comb"></span><span class="beak"><i></i><i></i></span><span class="eye"></span><span class="wattle"></span></span></span></span>
+        </button></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">2D-анимации и трансформации · HTML, CSS и JavaScript</footer>
+</body>
+</html>
